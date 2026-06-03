@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Calculator Colors -->
+    <color name="bg_dark">#17181A</color>
+    <color name="card_dark">#222427</color>
+    <color name="accent_blue">#00D2FF</color>
+    <color name="accent_pink">#928DAB</color>
+    <color name="text_grey">#7A7A7A</color>
+    <color name="btn_grey">#2D2F33</color>
+    <color name="btn_op">#FF9F0A</color>
+    <color name="btn_func">#A5A5A5</color>
+</resources>
